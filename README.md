@@ -1,4 +1,4 @@
-# 📡 Nifty哨兵 (Nifty Sentinel) — Financial Bubble Detection System for the Indian Stock Market
+# 📡Financial Bubble Detection System for the Indian Stock Market
 
 > **An enterprise-grade, end-to-end Machine Learning system utilizing causal feature engineering, alternative sentiment data (FinBERT NLP + India VIX), and a Stacking Ensemble architecture to detect speculative market bubbles and forecast impending drawdowns with strict temporal integrity.**
 
