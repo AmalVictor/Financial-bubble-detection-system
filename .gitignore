@@ -1,6 +1,92 @@
-venv/
+# ==========================================
+# 📡 Nifty哨兵 — Git Exclusions (.gitignore)
+# ==========================================
 
-# Environment secrets
+# ── Python Compiled & Cache Files ───────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# ── Virtual Environments & Dependencies ─────────────────────────────────────
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
 .env
 .env.*
 !.env.example
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+
+# ── Jupyter Notebook & Lab Checkpoints ─────────────────────────────────────
+.ipynb_checkpoints
+*/.ipynb_checkpoints/*
+.ipynb_checkpoints/
+.notebook_lock
+.ipython/
+
+# ── Serialized Machine Learning Models (Pickle / PyTorch / ONNX) ───────────
+# Exclude binary models and scalers to prevent repository bloating
+models/*.pkl
+models/*.pt
+models/*.onnx
+models/*.joblib
+models/*.h5
+models/*.bin
+models/stacking_ensemble*.pkl
+models/scaler*.pkl
+models/feature_cols*.pkl
+
+# ── Heavy Datasets & Data Folders ───────────────────────────────────────────
+# Exclude raw and processed CSV/Excel sheets generated during runtime
+data/*.csv
+data/*.xlsx
+data/*.parquet
+data/*.feather
+data/*.json
+data/exports/
+data/models/
+# Keep directory structures tracked while ignoring raw files
+!data/.gitkeep
+
+# ── Runtime Outputs & Generated Artifacts ──────────────────────────────────
+# Exclude local debugging logs and generated runtime artifacts
+*.log
+outputs/*.csv
+outputs/*.html
+# Keep feature importance charts for repository visualization
+!outputs/feature_importance.png
+!outputs/sentiment_price_divergence.png
+
+# ── IDEs, Editors, & OS Files ─────────────────────────────────────────────
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+.DS_Store
+Thumbs.db
+desktop.ini
